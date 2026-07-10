@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category - Vyle</title>
+
+    <link rel="icon" type="image/jpeg" href="IMAGES/vyle.jpg">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:ital,wght=0,700;1,900&display=swap" rel="stylesheet">
+    
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.1.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo-link">
+                <div class="logo-container" style="display: flex; align-items: center; gap: 12px; cursor: pointer;">
+                    <img src="IMAGES/vyle.jpg" alt="VYLE" class="brand-logo" style="height: 45px; width: auto; object-fit: contain;"> 
+                    <span class="logo-text" style="font-family: 'Inter', sans-serif; font-weight: 900; font-size: 28px; letter-spacing: 4px; text-transform: uppercase; color: #000000; text-decoration: none;">VYLE</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li class="has-mega-menu"><a href="category.html?type=men" class="nav-item">MEN</a></li>
+                <li class="has-mega-menu"><a href="category.html?type=women" class="nav-item">WOMEN</a></li>
+                <li class="has-mega-menu"><a href="category.html?type=kids" class="nav-item">KIDS</a></li>
+                <li class="has-mega-menu"><a href="category.html?type=sports" class="nav-item">SPORTS</a></li>
+                <li class="has-mega-menu"><a href="category.html?type=sale" class="nav-item sale-red">SALE</a></li>
+            </ul> 
+            
+            <div class="nav-icons">
+                <div class="search-box">
+                    <input type="text" placeholder="Search">
+                    <i class="fi fi-rr-search search-icon"></i>
+                </div>
+                <div class="icons" style="display: flex; align-items: center;">
+                    <i class="fi fi-rr-user user-icon" style="margin-right: 20px; cursor: pointer;"></i>
+                    <a href="cart.html" style="text-decoration: none; color: inherit; position: relative;">
+                        <i class="fi fi-rr-shopping-cart cart-icon" style="font-size: 22px;"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <h1 id="category-title" class="section-title">LOADING COLLECTION...</h1>
+        
+        <div id="category-product-grid" class="team-grid">
+            </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
